@@ -1,0 +1,2 @@
+0 sunglasses on
+1 sunglasses off
